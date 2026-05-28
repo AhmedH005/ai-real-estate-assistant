@@ -22,4 +22,4 @@ jobs:
       - uses: actions/checkout@v6
         with:
           fetch-depth: 0
-      - uses: Jwrede/tokentoll@753ca4d1150c74169b52a843439049b65e256d2b  # v0.6.1
+      - uses: Jwrede/tokentoll@41353077ea43ab67c755b9595665513e3ff9565b  # v0.8.0
